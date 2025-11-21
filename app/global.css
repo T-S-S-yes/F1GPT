@@ -1,0 +1,24 @@
+*{
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+  margin: 0;
+  padding:0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  background-image:url("assets/background.png")
+}
+
+
+main{
+  width:80;
+}
+
+.loader{
+  margin:10px;
+  width:50px;
+  
+}
